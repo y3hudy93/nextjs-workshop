@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+dist
+.pnpm-store
+build
+coverage
+*.min.js
+.env
+.env.local
+.DS_Store
